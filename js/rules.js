@@ -2,25 +2,20 @@
 // max: Movie B must fall within A ÷ max to A × max.
 // min: Movie B must be at least this fraction of A away from A on either side.
 export const LADDER = [
-  { rung: 60000000, max: 1.8, min: 0.15 },
-  { rung: 105000000, max: 1.75, min: 0.08 },
-  { rung: 183750000, max: 1.75, min: 0.04 },
-  { rung: 294000000, max: 1.6, min: 0.025 },
-  { rung: 441000000, max: 1.5, min: 0.02 },
-  { rung: 595350000, max: 1.35, min: 0.015 },
-  { rung: 803722500, max: 1.35, min: 0.01 },
-  { rung: 964467000, max: 1.2, min: 0.005 },
-  { rung: 1157360400, max: 1.2, min: 0.005 },
-  { rung: 1388832480, max: 1.2, min: 0.005 },
-  { rung: 1666598976, max: 1.2, min: 0.0 },
-  { rung: 1999918771, max: 1.2, min: 0.0 },
-  { rung: 2499898464, max: 1.25, min: 0.0 },
-  { rung: 3749847696, max: 1.5, min: 0.0 },
+  { rung: 60000000, max: 2, min: 0.15 },
+  { rung: 120000000, max: 2, min: 0.08 },
+  { rung: 240000000, max: 2, min: 0.04 },
+  { rung: 420000000, max: 1.75, min: 0.025 },
+  { rung: 735000000, max: 1.75, min: 0.01 },
+  { rung: 1102500000, max: 1.5, min: 0.005 },
+  { rung: 1653750000, max: 1.5, min: 0.0 },
+  { rung: 2480625000, max: 1.5, min: 0.0 },
+  { rung: 2976750000, max: 1.2, min: 0.0 },
 ];
 
 export const MIN_GROSS = 60000000;
-export const MAX_GROSS = 3749847696; // top rung of the ladder
-export const START_MAX_GROSS = 200000000;
+export const MAX_GROSS = 3749847696; // highest gross allowed in the movie list
+export const START_MAX_GROSS = 240000000;
 export const ENDGAME_TITLE = "Avengers: Endgame";
 
 // Chance that Movie B grosses more than Movie A (50/50).

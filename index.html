@@ -2,55 +2,86 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boxoffice Endgame</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Box Office Endgame</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
   <main>
-    <header class="topbar">
-      <div class="score">
-        <div class="score-now"><span id="correctCount">0</span></div>
-        <div class="score-best" id="bestText"></div>
-      </div>
-      <div class="progress-wrap">
-        <div class="progress-pct" id="progressPct">0%</div>
-        <div class="progress" role="progressbar" aria-label="Progress toward Avengers: Endgame" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-          <div class="progress-fill" id="progressFill"></div>
+    <div class="theater">
+      <div class="spire" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+      <header class="crest"><h1>Box Office Endgame</h1></header>
+
+      <section class="marquee" id="marquee">
+        <div class="board">
+          <div id="scoreView">
+            <div class="flip" id="correctCount" aria-label="Correct guesses">0</div>
+            <div class="best" id="bestText"></div>
+          </div>
+          <div class="message" id="boardMessage" hidden></div>
         </div>
-        <div class="progress-scale"><span>0%</span><span>100%</span></div>
-        <div class="progress-end" id="endgameLabel"></div>
-      </div>
-    </header>
 
-    <h1>Boxoffice Endgame</h1>
+        <div class="lights" id="lights" role="progressbar" aria-label="Progress toward Avengers: Endgame" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        <div class="scale">
+          <span>0%</span>
+          <span class="pct" id="progressPct">0%</span>
+          <span>100%<br><span id="endgameLabel"></span></span>
+        </div>
+      </section>
+
+      <section class="cards">
+        <article class="card" id="cardA" role="button" tabindex="0">
+          <span class="letter">A</span>
+          <div class="poster"></div>
+          <h2 class="title"></h2>
+          <p class="year"></p>
+          <p class="gross"></p>
+        </article>
+        <div class="vs" aria-hidden="true">VS</div>
+        <article class="card" id="cardB" role="button" tabindex="0">
+          <span class="letter">B</span>
+          <div class="poster"></div>
+          <h2 class="title"></h2>
+          <p class="year"></p>
+          <p class="gross"></p>
+        </article>
+      </section>
+    </div>
+
     <p id="prompt" class="prompt">Loading movies...</p>
+    <p id="feedback" class="sr-only" aria-live="polite"></p>
 
-    <section class="cards">
-      <article class="card" id="cardA" role="button" tabindex="0">
-        <div class="poster"></div>
-        <h2 class="title"></h2>
-        <p class="year"></p>
-        <p class="gross"></p>
-      </article>
-      <article class="card" id="cardB" role="button" tabindex="0">
-        <div class="poster"></div>
-        <h2 class="title"></h2>
-        <p class="year"></p>
-        <p class="gross"></p>
-      </article>
-    </section>
-
-    <p id="feedback" class="feedback" aria-live="polite"></p>
-
-    <section id="gameover" class="gameover" hidden>
-      <div class="gameover-box">
-        <h2 id="overTitle"></h2>
-        <ul id="statsList"></ul>
-        <button id="restart" class="next">Play again</button>
-      </div>
-    </section>
+    <footer class="footer">
+      <p>Movie data and posters from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>.<br>
+      This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    </footer>
   </main>
+
+  <section id="gameover" class="gameover" role="dialog" aria-labelledby="overTitle" hidden>
+    <div class="ticket">
+      <h2 id="overTitle"></h2>
+      <ul class="stats" id="statsList"></ul>
+      <div class="calendar" id="calendar">
+        <h3>Last 7 days</h3>
+        <ol class="week" id="week"></ol>
+        <p class="legend"><span class="key won"></span>Reached Endgame <span class="key played"></span>Played <span class="key missed"></span>Missed</p>
+        <div class="totals">
+          <p><b id="average"></b>Avg correct, 7 days</p>
+          <p><b id="endgames"></b>Endgames, all time</p>
+        </div>
+      </div>
+      <button id="share" type="button">Share</button>
+      <textarea id="shareText" rows="6" readonly aria-label="Your result, ready to copy" hidden></textarea>
+      <button id="practice" type="button" class="outline">Practice</button>
+      <button id="daily" type="button" class="outline" hidden></button>
+      <p class="next-note" id="nextNote">Next puzzle at 3 AM Eastern</p>
+    </div>
+  </section>
 
   <script type="module" src="js/app.js"></script>
 </body>
