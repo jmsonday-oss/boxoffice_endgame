@@ -1,0 +1,149 @@
+[
+  {
+    "id": 299534,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "gross": 2799439100,
+    "poster_url": null
+  },
+  {
+    "id": 299536,
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "gross": 2052415039,
+    "poster_url": null
+  },
+  {
+    "id": 597,
+    "title": "Titanic",
+    "year": 1997,
+    "gross": 2257844554,
+    "poster_url": null
+  },
+  {
+    "id": 140607,
+    "title": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "gross": 2068223624,
+    "poster_url": null
+  },
+  {
+    "id": 135397,
+    "title": "Jurassic World",
+    "year": 2015,
+    "gross": 1671713208,
+    "poster_url": null
+  },
+  {
+    "id": 634649,
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "gross": 1921847111,
+    "poster_url": null
+  },
+  {
+    "id": 1022789,
+    "title": "Inside Out 2",
+    "year": 2024,
+    "gross": 1698863818,
+    "poster_url": null
+  },
+  {
+    "id": 420818,
+    "title": "The Lion King",
+    "year": 2019,
+    "gross": 1662000000,
+    "poster_url": null
+  },
+  {
+    "id": 330457,
+    "title": "Frozen II",
+    "year": 2019,
+    "gross": 1450026933,
+    "poster_url": null
+  },
+  {
+    "id": 346698,
+    "title": "Barbie",
+    "year": 2023,
+    "gross": 1447000000,
+    "poster_url": null
+  },
+  {
+    "id": 361743,
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "gross": 1495696292,
+    "poster_url": null
+  },
+  {
+    "id": 533535,
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "gross": 1338000000,
+    "poster_url": null
+  },
+  {
+    "id": 109445,
+    "title": "Frozen",
+    "year": 2013,
+    "gross": 1290000000,
+    "poster_url": null
+  },
+  {
+    "id": 872585,
+    "title": "Oppenheimer",
+    "year": 2023,
+    "gross": 975000000,
+    "poster_url": null
+  },
+  {
+    "id": 950387,
+    "title": "A Minecraft Movie",
+    "year": 2025,
+    "gross": 958000000,
+    "poster_url": null
+  },
+  {
+    "id": 155,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "gross": 1004558444,
+    "poster_url": null
+  },
+  {
+    "id": 900001,
+    "title": "Napoleon Dynamite",
+    "year": 2004,
+    "gross": 46000000,
+    "poster_url": null
+  },
+  {
+    "id": 900002,
+    "title": "Whiplash",
+    "year": 2014,
+    "gross": 49000000,
+    "poster_url": null
+  },
+  {
+    "id": 900003,
+    "title": "Sicario",
+    "year": 2015,
+    "gross": 84000000,
+    "poster_url": null
+  },
+  {
+    "id": 900004,
+    "title": "Little Miss Sunshine",
+    "year": 2006,
+    "gross": 100000000,
+    "poster_url": null
+  },
+  {
+    "id": 900005,
+    "title": "Moneyball",
+    "year": 2011,
+    "gross": 110000000,
+    "poster_url": null
+  }
+]
