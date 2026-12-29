@@ -2,9 +2,9 @@
 // max: Movie B must fall within A ÷ max to A × max.
 // min: Movie B must be at least this fraction of A away from A on either side.
 export const LADDER = [
-  { rung: 60000000, max: 2, min: 0.15 },
-  { rung: 120000000, max: 2, min: 0.08 },
-  { rung: 240000000, max: 2, min: 0.04 },
+  { rung: 60000000, max: 2, min: 0.25 },
+  { rung: 120000000, max: 2, min: 0.15 },
+  { rung: 240000000, max: 2, min: 0.08 },
   { rung: 420000000, max: 1.75, min: 0.025 },
   { rung: 735000000, max: 1.75, min: 0.01 },
   { rung: 1102500000, max: 1.5, min: 0.005 },
